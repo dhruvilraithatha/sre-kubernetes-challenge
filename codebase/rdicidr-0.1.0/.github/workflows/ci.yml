@@ -10,6 +10,10 @@ jobs:
     name: Build and Test
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: codebase/rdicidr-0.1.0
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
