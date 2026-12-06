@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: '15.5.1'
           cache: npm
+          cache-dependency-path: codebase/rdicidr-0.1.0/package-lock.json
 
       - name: Install dependencies
         run: npm ci
